@@ -1,7 +1,7 @@
 import Navbar from "@/components/layout/Navbar";
 import { LocationCard } from "@/components/ui/LocationCard";
 import { Button } from "@/components/ui/button";
-import { ArrowRight, Globe2, MapPin } from "lucide-react";
+import { ArrowRight, ArrowUpRight, Compass, Globe2, MapPin } from "lucide-react";
 
 import topoBg from "@/assets/images/topo-pattern.png";
 import img1 from "@/assets/images/landscape-1.png";
